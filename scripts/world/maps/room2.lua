@@ -11,6 +11,7 @@ return {
   tileheight = 40,
   nextlayerid = 6,
   nextobjectid = 12,
+  backgroundcolor = { 131, 171, 116 },
   properties = {
     ["music"] = "man_nes",
     ["name"] = "Mancountry"
